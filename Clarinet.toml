@@ -1,0 +1,23 @@
+[project]
+name = "onchain-identity-forge"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+cache_dir = "/home/runner/workspace/onchain-identity-forge/./.requirements"
+boot_contracts = ["pox", "costs-v2", "bns"]
+[contracts.onchain-identity-forge]
+path = "contracts/onchain-identity-forge.clar"
+
+[repl]
+costs_version = 2
+parser_version = 2
+
+[repl.analysis]
+passes = ["check_checker"]
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
